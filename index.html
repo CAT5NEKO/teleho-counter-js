@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>テレホカウンター</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="win95-desktop">
+    <div class="win95-window" role="dialog" aria-label="テレホカウンター">
+      <div class="win95-titlebar">
+        <div class="titlebar-left">
+          <span class="titlebar-icon">☎</span>
+          <span class="win95-titlebar-text">テレホカウンター</span>
+        </div>
+        <div class="titlebar-controls">
+          <button class="win95-ctrl-btn" aria-label="最小化">
+            <span class="win95-ctrl-minimize"></span>
+          </button>
+          <button class="win95-ctrl-btn" aria-label="最大化">
+            <span class="win95-ctrl-maximize"></span>
+          </button>
+          <button class="win95-ctrl-btn" aria-label="閉じる">×</button>
+        </div>
+      </div>
+      <div class="win95-content">
+        <div class="counter-container">
+          <div class="counter-title">☎ テレホーダイ カウンター ☎</div>
+          <div id="time-display"></div>
+          <div class="win95-statusbar counter-statusbar">23:00–8:00 JST</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
